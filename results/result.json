@@ -1,0 +1,17 @@
+{
+ "name": "vlm4_molmo",
+ "group": "P4_VLM",
+ "stage": "S-infer",
+ "verdict": "pass",
+ "reason": "stable, accuracy above chance",
+ "metric": "accuracy (synthetic Sort-of-CLEVR, 200 questions)",
+ "value": 0.83,
+ "chance": 0.35,
+ "first10_loss": null,
+ "last10_loss": null,
+ "gpu_h": 0.205,
+ "gpu": "1",
+ "seed": 777,
+ "date": "2026-12-26 17:26",
+ "notes": "Molmo 7B-D (Deitke et al. 2024); weights allenai/Molmo-7B-D-0924; shape 1.000, relation 0.660; parsable replies 200/200; peak VRAM 16.1 GiB; seed 777"
+}
